@@ -1,0 +1,6 @@
+Kullanici_Adi Parola Kullanici_Tipi
+admin admin123 admin
+player1 pass123 player
+player2 pass123 player
+player3 asd123 player
+eray 999 player

@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1748356869 source:c:\users\msi-nb\desktop\pokemonsimulasyon\main.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	<vector>
+	<string>
+	<ctime>
+	<cstdlib>
+
